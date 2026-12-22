@@ -24,11 +24,8 @@ Two constraints govern everything below.
 | --- | --- |
 | Anything | [`AGENTS.md`](../../AGENTS.md), [`design.md`](../design.md), [`dynamic-fields.md`](./dynamic-fields.md) |
 | `apps/api` | [`api.md`](../api.md), `.agents/skills/nestjs-trpc/SKILL.md` |
-| `packages/db` | `.agents/skills/prisma-database-setup/SKILL.md` |
 | `apps/app` | `apps/app/AGENTS.md` → then the relevant guide in `apps/app/node_modules/next/dist/docs/01-app/` |
-| URL state | `.agents/skills/nuqs/SKILL.md` |
-| Any UI | `.agents/skills/shadcn/SKILL.md` and `rules/styling.md`, `rules/composition.md`, `rules/forms.md` |
-| `apps/agent` | `.agents/skills/eve/SKILL.md` → then `apps/agent/node_modules/eve/docs/README.md` |
+| `apps/agent` | `apps/agent/node_modules/eve/docs/README.md` |
 | A telemetry event | [`telemetry.md`](../telemetry.md) |
 
 ## 1. The design

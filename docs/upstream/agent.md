@@ -6,8 +6,8 @@ may move into the API. Local dev, the bridge env vars and the manual dispatch co
 are in `docs/setup.md`.
 
 **Read the eve guide before writing eve code** —
-`apps/agent/node_modules/eve/docs/README.md` matches the installed version;
-`.agents/skills/eve` is the skill. Guessing typechecks, builds, then misbehaves.
+`apps/agent/node_modules/eve/docs/README.md` matches the installed version.
+Guessing typechecks, builds, then misbehaves.
 
 ## Model
 

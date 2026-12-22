@@ -29,9 +29,10 @@ Prisma, Better Auth, eve, `apps/api`, `packages/ui`. Read it to understand
 intent. Never read it to decide how to build something here — none of those
 paths exist in this repo.
 
-Also check `.agents/skills/` before starting. The `convex-*` skills there cover
-auth, crons, env vars, seeding, testing, migrations, authz, and deploys. Tell
-the user which rules and skills you read.
+Also check `.agents/skills/` before starting. The official Convex skills (auth,
+crons, env vars, seeding, testing, migrations, authz, deploys) are not committed;
+`npx convex ai-files install` adds them locally. Tell the user which rules and
+skills you read.
 
 ## Always true
 
